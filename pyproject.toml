@@ -1,0 +1,10 @@
+[project]
+name = "sentence-segmentation"
+version = "0.1.0"
+description = "Sentence segmentation: split a long sentence into multiple short sentences"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyyaml>=6.0",
+    "spacy>=3.7.0",
+]

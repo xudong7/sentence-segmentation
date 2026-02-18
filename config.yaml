@@ -1,0 +1,35 @@
+# Sentence Segmentation Configuration
+
+segmentation:
+  # Minimum words in a sentence (sentences shorter will be merged)
+  min_words: 5
+  
+  # Maximum words in a sentence (sentences longer will be split)
+  max_words: 30
+  
+  # Merge sentences with less than this many words to next sentence
+  merge_threshold: 8
+  
+  # Split on these conjunctions when sentence is too long
+  split_conjunctions:
+    - "and"
+    - "but"
+    - "or"
+    - "so"
+    - "yet"
+    - "because"
+    - "although"
+    - "while"
+    - "when"
+    - "which"
+    - "who"
+    - "that"
+
+# spaCy model to use
+spacy:
+  model: "en_core_web_lg"
+  
+# Coreference resolution
+coreference:
+  enabled: true
+  min_mention_length: 2
