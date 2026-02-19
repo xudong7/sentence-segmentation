@@ -51,5 +51,167 @@
       "The journey is treacherous, with temperatures dropping to minus sixty degrees.",
       "Yet each year, hundreds attempt the ascent, drawn by the challenge."
     ]
+  },
+  {
+    "id": 6,
+    "original": "The study examined 1,200 participants over a five-year period, and the results consistently showed that daily exercise correlated with improved cognitive function. Although the mechanism remains unclear, researchers believe that increased blood flow to the brain may play a significant role. Furthermore, the control group, which did not exercise regularly, demonstrated notably lower test scores. These findings suggest that physical activity should be recommended as a preventive measure against age-related cognitive decline.",
+    "segmented": [
+      "The study examined 1,200 participants over a five-year period, and the results consistently showed that daily exercise correlated with improved cognitive function.",
+      "Although the mechanism remains unclear, researchers believe that increased blood flow to the brain may play a significant role.",
+      "Furthermore, the control group, which did not exercise regularly, demonstrated notably lower test scores.",
+      "These findings suggest that physical activity should be recommended as a preventive measure against age-related cognitive decline."
+    ]
+  },
+  {
+    "id": 7,
+    "original": "Dear Mr. Johnson, thank you for your inquiry regarding our product line. We have received your request and would like to confirm that your order has been shipped. The tracking number is available in your account dashboard. Should you have any questions, please do not hesitate to contact our support team. We appreciate your business and look forward to serving you again.",
+    "segmented": [
+      "Dear Mr. Johnson, thank you for your inquiry regarding our product line.",
+      "We have received your request and would like to confirm that your order has been shipped.",
+      "The tracking number is available in your account dashboard.",
+      "Should you have any questions, please do not hesitate to contact our support team.",
+      "We appreciate your business and look forward to serving you again."
+    ]
+  },
+  {
+    "id": 8,
+    "original": "To initialize the system, first ensure that all dependencies are installed. Run the installation script using sudo privileges. The configuration file should be placed in the /etc directory. After setup is complete, you may start the service using the command systemctl start myapp. The logs will be available in /var/log/myapp for debugging purposes.",
+    "segmented": [
+      "To initialize the system, first ensure that all dependencies are installed. Run the installation script using sudo privileges.",
+      "The configuration file should be placed in the /etc directory.",
+      "After setup is complete, you may start the service using the command systemctl start myapp.",
+      "The logs will be available in /var/log/myapp for debugging purposes."
+    ]
+  },
+  {
+    "id": 9,
+    "original": "Breaking news: City officials announced a major infrastructure project today. The initiative, valued at 2.5 billion dollars, will modernize transportation across the metropolitan area. Construction is expected to begin in spring and continue for three years. Residents have expressed both excitement and concern about the disruption. The mayor promised that alternative routes will be provided throughout the construction period.",
+    "segmented": [
+      "Breaking news:",
+      "City officials announced a major infrastructure project today.",
+      "The initiative, valued at 2.5 billion dollars, will modernize transportation across the metropolitan area.",
+      "Construction is expected to begin in spring and continue for three years.",
+      "Residents have expressed both excitement and concern about the disruption.",
+      "The mayor promised that alternative routes will be provided throughout the construction period."
+    ]
+  },
+  {
+    "id": 10,
+    "original": "Have you ever wondered why the sky appears blue at sunset? The answer lies in a phenomenon called Rayleigh scattering. Light from the sun contains all colors, but shorter wavelengths like blue scatter more easily. This is why we see a blue sky during the day and red hues at sunset. Next time you watch the sunset, remember the science behind the beauty!",
+    "segmented": [
+      "Have you ever wondered why the sky appears blue at sunset?",
+      "The answer lies in a phenomenon called Rayleigh scattering.",
+      "Light from the sun contains all colors, but shorter wavelengths like blue scatter more easily.",
+      "This is why we see a blue sky during the day and red hues at sunset.",
+      "Next time you watch the sunset, remember the science behind the beauty!"
+    ]
+  },
+  {
+    "id": 11,
+    "original": "The detective walked into the empty office. 'Anyone here?' he called out. Silence was his only answer. He examined the desk, noting the scattered papers and overturned chair. Something had happened here, something violent. As he pieced together the clues, a sound echoed from the basement. He drew his weapon and descended carefully.",
+    "segmented": [
+      "The detective walked into the empty office. 'Anyone here?' he called out. Silence was his only answer.",
+      "He examined the desk, noting the scattered papers and overturned chair. Something had happened here, something violent.",
+      "As he pieced together the clues, a sound echoed from the basement.",
+      "He drew his weapon and descended carefully."
+    ]
+  },
+  {
+    "id": 12,
+    "original": "The parties hereby agree to the following terms and conditions. The provider shall deliver services as outlined in Exhibit A. Payment shall be made within thirty days of invoice receipt. Either party may terminate this agreement with sixty days written notice. This contract shall be governed by the laws of the State of California. Both parties acknowledge that they have read and understood all provisions.",
+    "segmented": [
+      "The parties hereby agree to the following terms and conditions.",
+      "The provider shall deliver services as outlined in Exhibit A. Payment shall be made within thirty days of invoice receipt.",
+      "Either party may terminate this agreement with sixty days written notice.",
+      "This contract shall be governed by the laws of the State of California.",
+      "Both parties acknowledge that they have read and understood all provisions."
+    ]
+  },
+  {
+    "id": 13,
+    "original": "Start by preheating your oven to 350 degrees Fahrenheit. Mix the dry ingredients in a large bowl. Add the wet ingredients gradually, stirring until smooth. Pour the batter into a greased pan. Bake for thirty minutes or until a toothpick comes out clean. Let cool before serving. Enjoy your homemade cake!",
+    "segmented": [
+      "Start by preheating your oven to 350 degrees Fahrenheit.",
+      "Mix the dry ingredients in a large bowl.",
+      "Add the wet ingredients gradually, stirring until smooth. Pour the batter into a greased pan.",
+      "Bake for thirty minutes or until a toothpick comes out clean. Let cool before serving.",
+      "Enjoy your homemade cake!"
+    ]
+  },
+  {
+    "id": 14,
+    "original": "Transform your home with our revolutionary smart thermostat! Save up to thirty percent on energy bills while enjoying perfect comfort. The intuitive app lets you control temperature from anywhere. Installation takes less than thirty minutes. Join thousands of satisfied customers who have made the switch. Order now and receive free shipping!",
+    "segmented": [
+      "Transform your home with our revolutionary smart thermostat!",
+      "Save up to thirty percent on energy bills while enjoying perfect comfort.",
+      "The intuitive app lets you control temperature from anywhere. Installation takes less than thirty minutes.",
+      "Join thousands of satisfied customers who have made the switch.",
+      "Order now and receive free shipping!"
+    ]
+  },
+  {
+    "id": 15,
+    "original": "The patient presented with symptoms including fever, fatigue, and a persistent cough. Initial blood tests revealed elevated white blood cell count. The diagnosis indicated a bacterial infection requiring antibiotic treatment. After seventy-two hours of medication, the patient's condition improved significantly. Follow-up appointments were scheduled to monitor recovery progress.",
+    "segmented": [
+      "The patient presented with symptoms including fever, fatigue, and a persistent cough.",
+      "Initial blood tests revealed elevated white blood cell count.",
+      "The diagnosis indicated a bacterial infection requiring antibiotic treatment.",
+      "After seventy-two hours of medication, the patient's condition improved significantly.",
+      "Follow-up appointments were scheduled to monitor recovery progress."
+    ]
+  },
+  {
+    "id": 16,
+    "original": "In 1945, the world emerged from its darkest hour. The war had ended, and populations began rebuilding their shattered lives. New technologies promised a future of unprecedented prosperity. Nations gathered to establish organizations that would prevent future conflicts. Yet tensions simmered beneath the surface, foreshadowing the Cold War to come.",
+    "segmented": [
+      "In 1945, the world emerged from its darkest hour.",
+      "The war had ended, and populations began rebuilding their shattered lives.",
+      "New technologies promised a future of unprecedented prosperity.",
+      "Nations gathered to establish organizations that would prevent future conflicts.",
+      "Yet tensions simmered beneath the surface, foreshadowing the Cold War to come."
+    ]
+  },
+  {
+    "id": 17,
+    "original": "What makes a great leader? Is it vision, integrity, or the ability to inspire others? Some say it's natural talent, while others believe leadership can be taught. Consider the leaders you admire most. What qualities do they share? Now ask yourself: how can I develop these same qualities? The answers may surprise you.",
+    "segmented": [
+      "What makes a great leader?",
+      "Is it vision, integrity, or the ability to inspire others?",
+      "Some say it's natural talent, while others believe leadership can be taught. Consider the leaders you admire most. What qualities do they share?",
+      "Now ask yourself: how can I develop these same qualities?",
+      "The answers may surprise you."
+    ]
+  },
+  {
+    "id": 18,
+    "original": "Interviewer: What inspired you to start your company? Entrepreneur: I saw a problem that needed solving. Interviewer: What was the biggest challenge? Entrepreneur: Securing funding in the beginning. Interviewer: What advice would you give to aspiring founders? Entrepreneur: Never give up on your vision, but remain flexible in your approach.",
+    "segmented": [
+      "Interviewer: What inspired you to start your company?",
+      "Entrepreneur: I saw a problem that needed solving. Interviewer: What was the biggest challenge? Entrepreneur: Securing funding in the beginning.",
+      "Interviewer: What advice would you give to aspiring founders?",
+      "Entrepreneur: Never give up on your vision, but remain flexible in your approach."
+    ]
+  },
+  {
+    "id": 19,
+    "original": "The ocean waves crashed against the rocky shore, sending spray high into the air. Seabirds circled overhead, their cries mixing with the wind. Along the beach, shells lay scattered like treasures waiting to be discovered. The sunset painted the water in shades of orange and gold. It was a moment of perfect serenity.",
+    "segmented": [
+      "The ocean waves crashed against the rocky shore, sending spray high into the air.",
+      "Seabirds circled overhead, their cries mixing with the wind.",
+      "Along the beach, shells lay scattered like treasures waiting to be discovered.",
+      "The sunset painted the water in shades of orange and gold.",
+      "It was a moment of perfect serenity."
+    ]
+  },
+  {
+    "id": 20,
+    "original": "Wait! Before you go, please consider this important information. Our exclusive offer ends at midnight tonight. Don't miss this opportunity to save fifty percent on all items. That's right—everything in the store is half price! This is not a drill! Visit us now or miss out forever!",
+    "segmented": [
+      "Wait!",
+      "Before you go, please consider this important information. Our exclusive offer ends at midnight tonight.",
+      "Don't miss this opportunity to save fifty percent on all items.",
+      "That's right—everything in the store is half price! This is not a drill!",
+      "Visit us now or miss out forever!"
+    ]
   }
 ]
